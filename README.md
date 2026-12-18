@@ -1,3 +1,5 @@
-# TDS GA6 chart repository
+# TDS GA6 revenue chart
 
-Initialized for the chart report.
+`report.json` contains the chart assignment code and the exact revenue for each
+displayed date. `extract.txt` records how to reproduce the extraction from the
+assigned chart's point labels.

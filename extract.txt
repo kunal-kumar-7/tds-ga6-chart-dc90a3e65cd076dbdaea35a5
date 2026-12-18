@@ -1,0 +1,22 @@
+Open the revenue chart provided by the GA6 exam and record its displayed
+assignment code and all date codes in chart order. Hover over or focus each
+chart point and copy the exact revenue from its label or tooltip. Remove the
+dollar sign and thousands separators, preserve the sign, and discard a decimal
+suffix only when it is .00. Verify that each displayed date occurs once. Write
+the assignment code and date-to-integer mapping to report.json.
+
+Assignment: 5fa803e1b8e397e064d8e761
+
+Date	Revenue (whole USD)
+D01	93416
+D02	53472
+D03	41120
+D04	67213
+D05	93234
+D06	29403
+D07	16791
+D08	17535
+D09	33651
+D10	87597
+D11	33145
+D12	19514
